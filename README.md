@@ -8,6 +8,12 @@ RoomSync is a production-ready mobile and web application designed for synchroni
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20Android-orange.svg)
 
+## 📸 Screenshots
+
+![RoomSync Synchronized Player](assets/roomsync-player.webp)
+
+![RoomSync Landing Screen](assets/roomsync-landing.webp)
+
 ## 🚀 Core Features
 
 - **Universal Metadata Bridge**: Seamlessly resolve and sync links from **Spotify**, **Apple Music**, and **YouTube Music**.
